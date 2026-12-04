@@ -550,7 +550,7 @@ def construire_messe(do, fid, rap):
         pref = PREF_TEMPS.get(t, "Communis")
         if t == "Pentecote" and not fid.endswith("-0"):
             pref = "Communis"
-        if t in ("Epiphanie", "Septuagesime") and fid.endswith("-0"):
+        if t in ("Avent", "Epiphanie", "Septuagesime") and fid.endswith("-0"):  # dimanches : préface de la Trinité
             pref = "Trinitate"
     if re.match(r"R[eé]qui[eé]m", joindre(intro_la)):  # messes des défunts
         gloria, credo, pref = False, False, "Defunctorum"
