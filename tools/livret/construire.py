@@ -61,12 +61,20 @@ def condition(c):
     return vrai != neg
 
 
+COMPLEMENTS = pathlib.Path(__file__).resolve().parent / "complements"
+# messes votives complètes : le trait et le second alléluia pascal sont gardés, l'app choisit selon le temps
+VOTIVES_COMPLETES = {"Commune/Nuptialis"}
+
+
 class DO:
     def __init__(self, racine):
         self.www = pathlib.Path(racine) / "www"
         self._c = {}
 
     def chemin(self, lang, f):
+        p = COMPLEMENTS / lang / (f + ".txt")  # messes absentes de Divinum Officium (ex. messe de mariage)
+        if p.exists():
+            return p
         for dos in ("missa", "horas"):
             p = self.www / dos / lang / (f + ".txt")
             if p.exists():
@@ -421,7 +429,7 @@ def liste_fichiers(do):
     d = do.www / "horas" / "Latin" / "Commune"
     for p in sorted(d.glob("C*.txt")):
         out.append(f"Commune/{p.stem}")
-    for v in ("Commune/Votiva/V4", "Commune/Votiva/V6", "Commune/Coronatio", "Commune/Propaganda"):
+    for v in ("Commune/Votiva/V4", "Commune/Votiva/V6", "Commune/Coronatio", "Commune/Propaganda", "Commune/Nuptialis"):
         if do.chemin("Latin", v):
             out.append(v)
     return out
@@ -429,6 +437,7 @@ def liste_fichiers(do):
 
 COMMUNS = {  # titres des communs et messes votives : (latin, français)
     "C1v": ("Vigilia Apostolorum : Ego autem", "Vigile d’un Apôtre : Ego autem"),
+    "Nuptialis": ("Missa pro sponso et sponsa", "Messe de mariage (pour l’époux et l’épouse)"),
     "C2": ("Commune Martyris Pontificis : Statuit", "Commun d’un martyr pontife : Statuit"),
     "C2-1": ("Commune Martyris Pontificis : Sacerdotes Dei", "Commun d’un martyr pontife : Sacerdotes Dei"),
     "C2a": ("Commune unius Martyris : In virtute", "Commun d’un martyr : In virtute"),
@@ -578,7 +587,14 @@ def construire_messe(do, fid, rap):
     tr_la, tr_fr = piece(do, fid, "Tractus")
     if joindre(trg_la):
         tr_la, tr_fr = trg_la, trg_fr
-    if joindre(tr_la) and (t in ("Septuagesime", "Careme", "Passion") or not al_la):
+    complete = fid in VOTIVES_COMPLETES
+    if complete:  # alléluia pascal supplémentaire, marqué « tp »
+        gp_la, gp_fr = piece(do, fid, "GradualeP")
+        _, gpa_la, _ = decouper_graduel(gp_la)
+        _, gpa_fr, _ = decouper_graduel(gp_fr)
+        for k, a in enumerate(gpa_la):
+            pieces.append(("Alleluia", "al", mots(joindre(a)), a, gpa_fr[k] if k < len(gpa_fr) else [], True, "tp"))
+    if joindre(tr_la) and (t in ("Septuagesime", "Careme", "Passion") or not al_la or complete):
         pieces.append(("Tractus", "tr", mots(joindre(tr_la)), tr_la, tr_fr, False))
     se_la, se_fr = piece(do, fid, "Sequentia")
     if joindre(se_la):
@@ -593,15 +609,18 @@ def construire_messe(do, fid, rap):
         return items if k is None else items[:k]
 
     sortie = []
-    for nom, part, tm, la, fr, saut in pieces:
+    for nom, part, tm, la, fr, saut, *marque in pieces:
         if nom == "Introitus":
             la, fr = avant_gloria(la), avant_gloria(fr)
         cands = rap.candidats(part, tm, saut_alleluia=saut)
         if not cands and part == "co":
             cands = rap.candidats("an", tm)
-        sortie.append({"partie": nom, "ref": references(la), "la": joindre(la), "fr": joindre(fr), "candidats": cands})
-    for nom in ("Oratio", "Secreta", "Postcommunio"):
+        sortie.append({"partie": nom, "ref": references(la), "la": joindre(la), "fr": joindre(fr), "candidats": cands,
+                       **({"tp": True} if "tp" in marque else {})})
+    for nom in ("Oratio", "Secreta", "Postcommunio", "Benedictio", "BenedictioFinalis"):
         la, fr = piece(do, fid, nom)
+        if nom.startswith("Benedictio") and (fid not in VOTIVES_COMPLETES or not joindre(la)):  # bénédiction nuptiale
+            continue
         textes[nom] = {"la": joindre(la), "fr": joindre(fr)}
     k = classe(rank)
     if cat == "Commune":
@@ -625,6 +644,25 @@ PREFACES = {"Communis": "communis", "Nat": "de Nativitate Domini", "Epi": "de Ep
             "Dedicatio": "de Ecclesiae Dedicatione", "Sanctis": "de Omnibus Sanctis et Patronis", "Baptista": "de sancto Joanne Baptista",
             # préfaces propres (Avent, usage de France) et décret Quo magis (2020)
             "Adv": "de Adventu", "Angelis": "de Angelis", "Martyribus": "de Martyribus", "Nuptiis": "de nuptiis"}
+
+
+# Aspersion et chants que l'on peut ajouter au livret (motets, hymnes, antiennes) : (clé, incipit GregoBase, pièce, édition)
+AJOUTS = [
+    ("asperges", r"Asperges me", "an", "Solesmes"), ("vidi_aquam", r"Vidi aquam", "an", "Solesmes"),
+    ("adoro_te", r"Adoro te devote", "hy", "Solesmes"), ("o_salutaris", r"O salutaris Hostia I", "hy", "Solesmes"),
+    ("ave_verum", r"Ave verum", "va", "Solesmes"), ("tantum_ergo", r"Tantum ergo", "hy", "Solesmes"),
+    ("pange_lingua", r"Pange lingua\.\.\. Corporis", "hy", "Solesmes"), ("panis_angelicus", r"Panis angelicus I", "hy", "Solesmes"),
+    ("ecce_panis", r"Ecce panis Angelorum", "hy", "Solesmes"), ("jesu_dulcis", r"Jesu dulcis memoria", "hy", "Solesmes 1961"),
+    ("cor_jesu", r"Cor Jesu", "va", "Solesmes"), ("veni_creator", r"Veni Creator Spiritus", "hy", "Solesmes"),
+    ("veni_sancte", r"Veni Sancte Spiritus reple", "an", "Solesmes 1961"), ("ubi_caritas", r"Ubi caritas et amor", "va", "Solesmes 1957"),
+    ("te_deum", r"Te Deum \(Simple tone\)", "hy", "Solesmes"), ("christus_vincit", r"Christus vincit", "va", "Solesmes"),
+    ("ave_maria", r"Ave Maria \(Salutatio Angelica\)", "va", "Solesmes 1961"), ("sub_tuum", r"Sub tuum praesidium", "an", "Solesmes"),
+    ("ave_maris_stella", r"Ave maris stella \(in sollemnitatis\)", "hy", "Solesmes 1961"), ("inviolata", r"Inviolata", "se", "Solesmes"),
+    ("salve_regina", r"Salve Regina", "an", "Solesmes 1961"), ("regina_caeli", r"Regina caeli", "an", "Solesmes"),
+    ("alma_solennel", r"Alma Redemptoris Mater", "an", "Solesmes 1961"), ("ave_regina_solennel", r"Ave Regina caelorum", "an", "Solesmes 1961"),
+    ("rorate_caeli", r"Rorate caeli desuper", "va", "Solesmes"), ("attende_domine", r"Attende Domine", "va", "Solesmes"),
+    ("parce_domine", r"Parce Domine", "an", "Solesmes"),
+]
 
 
 def bibliotheque(chants):
@@ -665,6 +703,8 @@ def bibliotheque(chants):
                "sanctus": ordi["XVIII"]["sanctus"], "agnus": cherche(r"Agnus Dei \(in Miss\. def\.\)", "ky"),
                "requiescant": cherche(r"Requiescant", "ky")}
     autres = {"ecce_dominus_veniet": cherche(r"Ecce Dominus veniet", "an", "Solesmes 1961"), "dies_irae": cherche(r"Dies irae", "se")}
+    for cle, rx, part, version in AJOUTS:
+        autres[cle] = cherche(rx, part, version) or cherche(rx, part)
     return {"ordinaire": ordi, "credo": credos, "prefaces": prefs, "mariales": mariales, "defunts": defunts, "autres": autres}
 
 

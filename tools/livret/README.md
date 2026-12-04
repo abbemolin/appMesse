@@ -19,3 +19,10 @@ l'appli fait choisir, et retient le choix.
 
 Relancer : Actions → « Générer le livret de chant » (ou en local :
 `python3 tools/livret/construire.py --do-root <divinum-officium>/web --gregobase <GregoBase>/gregobase_online.sql`).
+
+Messes absentes de Divinum Officium : `complements/<Latin|Francais>/Commune/*.txt`, au même format, lues avant DO.
+C'est le cas de la messe de mariage (`Commune/Nuptialis`, *Missa pro sponso et sponsa*) : propre, trait et alléluia pascal
+(l'appli choisit selon la date), bénédiction nuptiale et bénédiction *Deus Abraham* (oraisons `Benedictio`, `BenedictioFinalis`).
+`bibliotheque.json › autres` donne aussi l'aspersion (*Asperges me*, *Vidi aquam*) et les chants que l'on peut ajouter
+(motets, hymnes, antiennes : liste `AJOUTS`).
+
