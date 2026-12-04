@@ -465,7 +465,7 @@ COMMUNS = {  # titres des communs et messes votives : (latin, français)
     "C9": ("Missa Defunctorum quotidiana : Requiem", "Messe des défunts (Requiem)"),
     "C10": ("Missa de Sancta Maria : Salve Sancta Parens (a Trinitate ad Adventum)",
             "Messe de la Sainte Vierge : Salve Sancta Parens (de la Trinité à l’Avent)"),
-    "C10a": ("Missa de Sancta Maria in Adventu : Rorate", "Messe de la Sainte Vierge en Avent : Rorate (messe Rorate)"),
+    "C10a": ("Missa Rorate : de Sancta Maria in Adventu", "Messe Rorate (Sainte Vierge en Avent)"),
     "C10b": ("Missa de Sancta Maria : Vultum tuum (a Nativitate ad Purificationem)",
              "Messe de la Sainte Vierge : Vultum tuum (de Noël à la Purification)"),
     "C10c": ("Missa de Sancta Maria : Salve Sancta Parens (post Purificationem)",
@@ -588,8 +588,14 @@ def construire_messe(do, fid, rap):
         if joindre(la):
             pieces.append((nom, part, mots(joindre(la)), la, fr, False))
 
+    def avant_gloria(items):  # l'antienne de l'introït est répétée après le Gloria Patri : on ne la garde qu'une fois
+        k = next((i for i, x in enumerate(items) if x.get("gloria")), None)
+        return items if k is None else items[:k]
+
     sortie = []
     for nom, part, tm, la, fr, saut in pieces:
+        if nom == "Introitus":
+            la, fr = avant_gloria(la), avant_gloria(fr)
         cands = rap.candidats(part, tm, saut_alleluia=saut)
         if not cands and part == "co":
             cands = rap.candidats("an", tm)
