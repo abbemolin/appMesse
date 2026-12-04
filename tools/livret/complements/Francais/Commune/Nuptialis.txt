@@ -1,0 +1,55 @@
+[Missa]
+Messe pour l’époux et l’épouse
+
+[Introitus]
+!Tob 7:15; 8:19
+v. Que le Dieu d’Israël vous unisse, et qu’il soit lui-même avec vous, lui qui a eu pitié de deux enfants uniques ; et maintenant, Seigneur, faites qu’ils vous bénissent plus pleinement.
+!Ps 127:1
+Heureux tous ceux qui craignent le Seigneur, qui marchent dans ses voies.
+&Gloria
+v. Que le Dieu d’Israël vous unisse, et qu’il soit lui-même avec vous, lui qui a eu pitié de deux enfants uniques ; et maintenant, Seigneur, faites qu’ils vous bénissent plus pleinement.
+
+[Oratio]
+Exaucez-nous, Dieu tout-puissant et miséricordieux, afin que ce qui s’accomplit par notre ministère soit plus encore rempli de votre bénédiction.
+$Per Dominum
+
+[Graduale]
+!Ps 127:3
+Ton épouse sera comme une vigne féconde aux flancs de ta maison.
+V. Tes fils, comme de jeunes plants d’olivier autour de ta table. Alléluia, alléluia.
+!Ps 19:3
+Que le Seigneur vous envoie son secours du sanctuaire, et que de Sion il vous protège. Alléluia.
+
+[GradualeP]
+!Ps 133:3
+Alléluia, alléluia.
+Que le Seigneur vous bénisse de Sion, lui qui a fait le ciel et la terre. Alléluia.
+
+[Tractus]
+!Ps 127:4-6
+Ainsi sera béni l’homme qui craint le Seigneur.
+V. Que le Seigneur te bénisse de Sion, et puisses-tu voir le bonheur de Jérusalem tous les jours de ta vie.
+V. Puisses-tu voir les fils de tes fils. Paix sur Israël !
+
+[Offertorium]
+!Ps 30:15-16
+En vous j’ai espéré, Seigneur ; j’ai dit : Vous êtes mon Dieu, mes jours sont entre vos mains.
+
+[Secreta]
+Recevez, Seigneur, nous vous en prions, l’offrande que nous vous présentons pour la loi sacrée du mariage ; et, puisque vous en êtes l’auteur, soyez-en aussi l’ordonnateur.
+$Per Dominum
+
+[Benedictio]
+Soyez favorable, Seigneur, à nos supplications, et assistez avec bonté l’institution que vous avez établie pour la propagation du genre humain, afin que ce qui est uni par vous soit conservé par votre secours. Par notre Seigneur. ℟. Amen.
+Prions. Ô Dieu, qui par la puissance de votre force avez tout créé de rien ; qui, après avoir disposé les commencements de l’univers, avez donné à l’homme, fait à l’image de Dieu, l’aide inséparable de la femme, en tirant de la chair de l’homme l’origine du corps de la femme, pour enseigner qu’il n’est jamais permis de séparer ce qu’il vous a plu de former d’un seul ; ô Dieu, qui avez consacré l’union conjugale par un si grand mystère que vous avez voulu figurer dans l’alliance des noces le sacrement du Christ et de l’Église ; ô Dieu, par qui la femme est unie à l’homme, et qui donnez à cette société, établie dès l’origine, la seule bénédiction qui n’ait été enlevée ni par la peine du péché originel ni par la sentence du déluge : regardez avec bonté votre servante que voici, qui, sur le point de s’unir à son époux, demande à être fortifiée de votre protection. Qu’il y ait en elle un joug d’amour et de paix ; qu’elle se marie dans le Christ, fidèle et chaste, et qu’elle demeure l’imitatrice des saintes femmes ; qu’elle soit aimable à son mari comme Rachel, sage comme Rébecca, d’une longue vie et fidèle comme Sara ; que l’auteur de la prévarication n’usurpe rien sur aucun de ses actes ; qu’elle demeure attachée à la foi et aux commandements ; unie à un seul époux, qu’elle fuie tout contact illicite ; qu’elle fortifie sa faiblesse par la vigueur de la discipline ; qu’elle soit grave dans sa retenue, vénérable dans sa pudeur, instruite des enseignements célestes ; qu’elle soit féconde en enfants, éprouvée et innocente ; qu’elle parvienne au repos des bienheureux et au royaume céleste ; et qu’ils voient tous deux les enfants de leurs enfants jusqu’à la troisième et la quatrième génération, et parviennent à la vieillesse désirée. Par le même Jésus-Christ notre Seigneur. ℟. Amen.
+
+[Communio]
+!Ps 127:4; 127:6
+Ainsi sera béni tout homme qui craint le Seigneur ; et puisses-tu voir les fils de tes fils. Paix sur Israël !
+
+[Postcommunio]
+Nous vous en prions, Dieu tout-puissant, accompagnez de votre bienveillante faveur ce que votre providence a institué, afin de garder dans une longue paix ceux que vous unissez par une alliance légitime.
+$Per Dominum
+
+[BenedictioFinalis]
+Que le Dieu d’Abraham, le Dieu d’Isaac et le Dieu de Jacob soit avec vous, et qu’il accomplisse en vous sa bénédiction, afin que vous voyiez les enfants de vos enfants jusqu’à la troisième et la quatrième génération, et qu’ensuite vous possédiez la vie éternelle sans fin, avec l’aide de notre Seigneur Jésus-Christ, qui, avec le Père et le Saint-Esprit, vit et règne, Dieu, dans tous les siècles des siècles. ℟. Amen.

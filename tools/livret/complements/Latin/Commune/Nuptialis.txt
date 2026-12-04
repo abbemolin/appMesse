@@ -1,0 +1,58 @@
+[Missa]
+Missa pro sponso et sponsa
+
+[Rule]
+no Gloria;no Credo;Prefatio=Nuptiis
+
+[Introitus]
+!Tob 7:15; 8:19
+v. Deus Israël conjúngat vos: et ipse sit vobíscum, qui misértus est duóbus únicis: et nunc, Dómine, fac eos plénius benedícere te.
+!Ps 127:1
+Beáti omnes, qui timent Dóminum: qui ámbulant in viis ejus.
+&Gloria
+v. Deus Israël conjúngat vos: et ipse sit vobíscum, qui misértus est duóbus únicis: et nunc, Dómine, fac eos plénius benedícere te.
+
+[Oratio]
+Exáudi nos, omnípotens et miséricors Deus: ut, quod nostro ministrátur offício, tua benedictióne pótius impleátur.
+$Per Dominum
+
+[Graduale]
+!Ps 127:3
+Uxor tua sicut vitis abúndans in latéribus domus tuæ.
+V. Fílii tui sicut novéllæ olivárum in circúitu mensæ tuæ. Allelúja, allelúja.
+!Ps 19:3
+Mittat vobis Dóminus auxílium de sancto: et de Sion tueátur vos. Allelúja.
+
+[GradualeP]
+!Ps 133:3
+Allelúja, allelúja.
+Benedícat vobis Dóminus ex Sion: qui fecit cælum et terram. Allelúja.
+
+[Tractus]
+!Ps 127:4-6
+Ecce sic benedicétur omnis homo, qui timet Dóminum.
+V. Benedícat tibi Dóminus ex Sion: et vídeas bona Jerúsalem ómnibus diébus vitæ tuæ.
+V. Et vídeas fílios filiórum tuórum: pax super Israël.
+
+[Offertorium]
+!Ps 30:15-16
+In te sperávi, Dómine: dixi: Tu es Deus meus: in mánibus tuis témpora mea.
+
+[Secreta]
+Súscipe, quǽsumus, Dómine, pro sacra connúbii lege munus oblátum: et, cujus largítor es óperis, esto dispósitor.
+$Per Dominum
+
+[Benedictio]
+Propitiáre, Dómine, supplicatiónibus nostris, et institútis tuis, quibus propagatiónem humáni géneris ordinásti, benígnus assíste: ut, quod te auctóre júngitur, te auxiliánte servétur. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
+Orémus. Deus, qui potestáte virtútis tuæ de níhilo cuncta fecísti: qui dispósitis universitátis exórdiis, hómini, ad imáginem Dei facto, ídeo inseparábile mulíeris adjutórium condidísti, ut femíneo córpori de viríli dares carne princípium, docens, quod ex uno placuísset institúi, numquam licére disjúngi: Deus, qui tam excellénti mystério conjugálem cópulam consecrásti, ut Christi et Ecclésiæ sacraméntum præsignáres in fœdere nuptiárum: Deus, per quem múlier júngitur viro, et socíetas principáliter ordináta ea benedictióne donátur, quæ sola nec per originális peccáti pœnam, nec per dilúvii est abláta senténtiam: réspice propítius super hanc fámulam tuam, quæ maritáli jungénda consórtio, tua se éxpetit protectióne muníri: sit in ea jugum dilectiónis et pacis: fidélis et casta nubat in Christo, imitatríxque sanctárum permáneat feminárum: sit amábilis viro suo, ut Rachel: sápiens, ut Rebécca: longǽva et fidélis, ut Sara: nihil in ea ex áctibus suis ille auctor prævaricatiónis usúrpet: nexa fídei mandatísque permáneat: uni thoro juncta, contáctus illícitos fúgiat: múniat infirmitátem suam róbore disciplínæ: sit verecúndia gravis, pudóre venerábilis, doctrínis cæléstibus erudíta: sit fecúnda in sóbole, sit probáta et ínnocens: et ad beatórum réquiem atque ad cæléstia regna pervéniat: et vídeant ambo fílios filiórum suórum, usque in tértiam et quartam generatiónem, et ad optátam pervéniant senectútem. Per eúndem Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
+
+[Communio]
+!Ps 127:4; 127:6
+Ecce sic benedicétur omnis homo, qui timet Dóminum: et vídeas fílios filiórum tuórum: pax super Israël.
+
+[Postcommunio]
+Quǽsumus, omnípotens Deus: institúta providéntiæ tuæ pio favóre comitáre; ut, quos legítima societáte connéctis, longǽva pace custódias.
+$Per Dominum
+
+[BenedictioFinalis]
+Deus Ábraham, Deus Isaac, et Deus Jacob sit vobíscum: et ipse adímpleat benedictiónem suam in vobis: ut videátis fílios filiórum vestrórum usque ad tértiam et quartam generatiónem, et póstea vitam ætérnam habeátis sine fine: adjuvánte Dómino nostro Jesu Christo, qui cum Patre et Spíritu Sancto vivit et regnat Deus, per ómnia sǽcula sæculórum. ℟. Amen.
