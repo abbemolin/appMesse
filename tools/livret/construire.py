@@ -622,7 +622,9 @@ PREFACES = {"Communis": "communis", "Nat": "de Nativitate Domini", "Epi": "de Ep
             "Regis": "de D. N. Iesu Christo Rege", "Spiritu": "de Spiritu Sancto", "Pent": "de Spiritu Sancto",
             "Trinitate": "de sanctissima Trinitate", "Maria": "de beata Maria Virgine", "Joseph": "de sancto Ioseph Sponso B. M. V.",
             "Apostolis": "de Apostolis", "Defunctorum": "defunctorum", "Sacramento": "de sanctissima Eucharistia",
-            "Dedicatio": "de Ecclesiae Dedicatione", "Sanctis": "de Omnibus Sanctis et Patronis", "Baptista": "de sancto Joanne Baptista"}
+            "Dedicatio": "de Ecclesiae Dedicatione", "Sanctis": "de Omnibus Sanctis et Patronis", "Baptista": "de sancto Joanne Baptista",
+            # préfaces propres (Avent, usage de France) et décret Quo magis (2020)
+            "Adv": "de Adventu", "Angelis": "de Angelis", "Martyribus": "de Martyribus", "Nuptiis": "de nuptiis"}
 
 
 def bibliotheque(chants):
@@ -649,6 +651,7 @@ def bibliotheque(chants):
     prefs = {}
     for k, nom in PREFACES.items():
         prefs[k] = {ton: cherche(rf"Praefatio {ton} {re.escape(nom)}", "pr", "Missale Romanum 1962")
+                    or cherche(rf"Praefatio {ton} {re.escape(nom)}", "pr", "Quo magis (2020)")
                     for ton in ("solemnis", "ferialis", "solemnior")}
     if not prefs["Defunctorum"]["solemnis"]:
         prefs["Defunctorum"]["solemnis"] = cherche(r"Praefatio defunctorum", "pr")
