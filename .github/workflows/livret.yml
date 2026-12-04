@@ -1,0 +1,47 @@
+name: Générer le livret de chant
+# Produit data/livret/ : toutes les messes du missel de 1962 (Divinum Officium, version figée)
+# rapprochées des partitions de GregoBase (dump SQL public). À relancer quand GregoBase s'enrichit.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: generation
+  cancel-in-progress: false
+jobs:
+  generer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: DivinumOfficium/divinum-officium
+          ref: a7b3f34e142c9760087c3e5342501e231fccce5b
+          path: _do
+          sparse-checkout: |
+            web/www/missa/Latin
+            web/www/missa/Francais
+            web/www/horas/Latin/Commune
+            web/www/horas/Francais/Commune
+            web/www/horas/Latin/Psalterium/Common
+            web/www/horas/Francais/Psalterium/Common
+            web/www/Tabulae/Kalendaria
+      - uses: actions/checkout@v4
+        with:
+          repository: gregorio-project/GregoBase
+          path: _gb
+      - name: Générer
+        run: python3 tools/livret/construire.py --do-root _do/web --gregobase _gb/gregobase_online.sql
+      - name: Publier
+        run: |
+          rm -rf _do _gb
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/livret
+          git diff --cached --quiet || git commit -qm "Livret de chant : données régénérées"
+          for essai in 1 2 3 4 5; do
+            git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep $(( essai * 30 ))
+          done
+          exit 1
