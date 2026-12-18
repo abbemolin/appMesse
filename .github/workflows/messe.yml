@@ -35,6 +35,14 @@ jobs:
           FIN: ${{ github.event.inputs.fin }}
         run: |
           python3 tools/messe/generate.py --do-root _do/web --from "${DEBUT:-$(date +%F)}" --to "${FIN:-$(( $(date +%Y) + 1 ))-12-31}"
+      - name: Messes votives (Rorate, 1er vendredi, 1er samedi)
+        env:
+          DEBUT: ${{ github.event.inputs.debut }}
+          FIN: ${{ github.event.inputs.fin }}
+        run: |
+          python3 tools/messe/votives.py --do-root _do/web --from "${DEBUT:-$(date +%F)}" --to "${FIN:-$(( $(date +%Y) + 1 ))-12-31}"
+      - name: Corrections de l'ordo et titres corrigés
+        run: python3 tools/propre/ordo.py && python3 tools/propre/releve.py
       - name: Publier
         if: always()
         run: |

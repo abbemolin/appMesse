@@ -41,19 +41,31 @@
 },
 "2026-11-10": {
 "titre": "S. Andreæ Avellini Confessoris",
-"titre_fr": "St. André Avellin Confesseur",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: Ss. Tryphonis, Respicii, et Nymphæ Virg., Martyrum",
+"titre_fr": "St André Avellin Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: Ss. Tryphonis, Respicii, et Nymphæ Virg., Martyrum"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St. André Avellin Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2026-11-11": {
 "titre": "S. Martini Episcopi et Confessoris",
-"titre_fr": "St Martin, Evêque et Confesseur",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: S. Mennæ Martyris",
+"titre_fr": "St Martin, Évêque et Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: S. Mennæ Martyris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Martin, Evêque et Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2026-11-12": {
 "titre": "S. Martini Papæ et Martyris",
@@ -73,11 +85,17 @@
 },
 "2026-11-14": {
 "titre": "S. Josaphat Episcopi et Martyris",
-"titre_fr": "St. Josaphat Evêque et Martyrs",
-"couleur": "Rouge",
+"comm": "Scriptura: Sabbato infra Hebdomadam V quæ superfuit post Epiphaniam III. Novembris",
+"titre_fr": "St Josaphat Évêque et Martyrs",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Sabbato infra Hebdomadam V quæ superfuit post Epiphaniam III. Novembris"
+"couleur": "Rouge",
+"_moteur": {
+"titre_fr": "St. Josaphat Evêque et Martyrs",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Rouge"
+}
 },
 "2026-11-15": {
 "titre": "Dominica VI quæ superfuit Post Epiphaniam IV. Novembris",
@@ -97,11 +115,17 @@
 },
 "2026-11-17": {
 "titre": "S. Gregorii Thaumaturgi Episcopi et Confessoris",
-"titre_fr": "St. Grégoire Thaumaturge Evêque et Confesseur",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria III infra Hebdomadam VI quæ superfuit post Epiphaniam IV. Novembris",
+"titre_fr": "St Grégoire Thaumaturge Évêque et Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria III infra Hebdomadam VI quæ superfuit post Epiphaniam IV. Novembris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St. Grégoire Thaumaturge Evêque et Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2026-11-18": {
 "titre": "In Dedicatione Basilicarum Ss. Apostolorum Petri et Pauli",
@@ -113,19 +137,31 @@
 },
 "2026-11-19": {
 "titre": "S. Elisabeth Viduæ",
-"titre_fr": "Ste. Elisabeth Veuve",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: S. Pontiani Papæ et Martyris",
+"titre_fr": "Ste Élisabeth Veuve",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: S. Pontiani Papæ et Martyris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "Ste. Elisabeth Veuve",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2026-11-20": {
 "titre": "S. Felicis de Valois Confessoris",
-"titre_fr": "St. Félix de Valois Confesseur",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria VI infra Hebdomadam VI quæ superfuit post Epiphaniam IV. Novembris",
+"titre_fr": "St Félix de Valois Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria VI infra Hebdomadam VI quæ superfuit post Epiphaniam IV. Novembris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St. Félix de Valois Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2026-11-21": {
 "titre": "In Presentatione Beatæ Mariæ Virginis",
@@ -153,11 +189,17 @@
 },
 "2026-11-24": {
 "titre": "S. Joannis a Cruce Confessoris et Ecclesiæ Doctoris",
-"titre_fr": "St. Jean de la Croix Confesseur et Docteur de l'Eglise",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: S. Chrysogoni Martyris",
+"titre_fr": "St Jean de la Croix Confesseur et Docteur de l’Église",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: S. Chrysogoni Martyris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St. Jean de la Croix Confesseur et Docteur de l'Eglise",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2026-11-25": {
 "titre": "S. Catharinæ Virginis et Martyris",
@@ -233,11 +275,17 @@
 },
 "2026-12-04": {
 "titre": "S. Petri Chrysologi Episcopi Confessoris et Ecclesiæ Doctoris",
-"titre_fr": "St Pierre Chrysologue Evêque Confesseur et Docteur de l'Eglise",
-"couleur": "Blanc",
+"comm": "Commemoratio: Feria VI infra Hebdomadam I Adventus",
+"titre_fr": "St Pierre Chrysologue Évêque Confesseur et Docteur de l’Église",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio: Feria VI infra Hebdomadam I Adventus"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Pierre Chrysologue Evêque Confesseur et Docteur de l'Eglise",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2026-12-05": {
 "titre": "Sabbato infra Hebdomadam I Adventus",
@@ -257,11 +305,17 @@
 },
 "2026-12-07": {
 "titre": "S. Ambrosii Episcopi Confessoris et Ecclesiæ Doctoris",
-"titre_fr": "St Ambroise Evêque Confesseur et Docteur de l'Eglise",
-"couleur": "Blanc",
+"comm": "Commemoratio: Feria II infra Hebdomadam II Adventus",
+"titre_fr": "St Ambroise Évêque Confesseur et Docteur de l’Église",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio: Feria II infra Hebdomadam II Adventus"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Ambroise Evêque Confesseur et Docteur de l'Eglise",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2026-12-08": {
 "titre": "In Conceptione Immaculata Beatæ Mariæ Virginis",
@@ -409,11 +463,17 @@
 },
 "2026-12-26": {
 "titre": "S. Stephani Protomartyris",
-"titre_fr": "St Etienne Protomartyr",
-"couleur": "Rouge",
+"comm": "Commemoratio: Diei II infra Octavam Nativitatis",
+"titre_fr": "St Étienne Protomartyr",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Commemoratio: Diei II infra Octavam Nativitatis"
+"couleur": "Rouge",
+"_moteur": {
+"titre_fr": "St Etienne Protomartyr",
+"classe": "2e classe",
+"rang": 2,
+"couleur": "Rouge"
+}
 },
 "2026-12-27": {
 "titre": "Dominica Infra Octavam Nativitatis",
@@ -425,11 +485,18 @@
 },
 "2026-12-28": {
 "titre": "Diei IV infra Octavam Nativitatis",
-"titre_fr": "IVème jour de l'octave de la Nativité",
-"couleur": "Blanc",
+"comm": "Commemoratio : Ss. Innocentium",
+"titre_fr": "Ss. Innocents, Martyrs",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Commemoratio : Ss. Innocentium"
+"couleur": "Rouge",
+"correction": "Missel de 1962 (le moteur donne le 4e jour de l’octave)",
+"_moteur": {
+"titre_fr": "IVème jour de l'octave de la Nativité",
+"classe": "2e classe",
+"rang": 2,
+"couleur": "Blanc"
+}
 },
 "2026-12-29": {
 "titre": "Die V infra Octavam Nativitatis",
@@ -441,11 +508,17 @@
 },
 "2026-12-30": {
 "titre": "Die VI infra Octavam Nativitatis",
-"titre_fr": "VIème jour de l'octave de la Nativité",
-"couleur": "Blanc",
+"comm": "",
+"titre_fr": "6e jour dans l’octave de la Nativité",
 "classe": "2e classe",
 "rang": 2,
-"comm": ""
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "VIème jour de l'octave de la Nativité",
+"classe": "2e classe",
+"rang": 2,
+"couleur": "Blanc"
+}
 },
 "2026-12-31": {
 "titre": "Die VII infra Octavam Nativitatis",
@@ -457,11 +530,18 @@
 },
 "2027-01-01": {
 "titre": "In Circumcisione Domini",
-"titre_fr": "Circoncision de Notre-Seigneur",
+"comm": "",
+"titre_fr": "Octave de la Nativité du Seigneur",
+"classe": "1re classe",
+"rang": 1,
 "couleur": "Blanc",
+"correction": "Rubriques de 1960 (le moteur donne la Circoncision, 2e classe)",
+"_moteur": {
+"titre_fr": "Circoncision de Notre-Seigneur",
 "classe": "2e classe",
 "rang": 2,
-"comm": ""
+"couleur": "Blanc"
+}
 },
 "2027-01-02": {
 "titre": "Sanctæ Mariæ Sabbato",
@@ -561,11 +641,17 @@
 },
 "2027-01-14": {
 "titre": "S. Hilarii Episcopi Confessoris Ecclesiæ Doctoris",
-"titre_fr": "S. Hilaire Evêque et Confesseur Docteur de l'Eglise",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: S. Felicis Presbyteri et Martyris",
+"titre_fr": "S. Hilaire Évêque et Confesseur Docteur de l’Église",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: S. Felicis Presbyteri et Martyris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "S. Hilaire Evêque et Confesseur Docteur de l'Eglise",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-01-15": {
 "titre": "S. Pauli Primi Eremitæ et Confessoris",
@@ -1345,11 +1431,17 @@
 },
 "2027-04-22": {
 "titre": "SS. Soteris et Caji Summorum Pontificum et Martyrum",
-"titre_fr": "Saints Soter et Caius, Souverains Pontifs et Martyrs",
-"couleur": "Rouge",
+"comm": "Scriptura: Feria Quinta infra Hebdomadam III post Octavam Paschæ",
+"titre_fr": "Ss. Soter et Caïus, Papes et Martyrs",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria Quinta infra Hebdomadam III post Octavam Paschæ"
+"couleur": "Rouge",
+"_moteur": {
+"titre_fr": "Saints Soter et Caius, Souverains Pontifs et Martyrs",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Rouge"
+}
 },
 "2027-04-23": {
 "titre": "Feria Sexta infra Hebdomadam III post Octavam Paschæ",
@@ -1377,19 +1469,31 @@
 },
 "2027-04-26": {
 "titre": "SS. Cleti et Marcellini Summorum Pontificum et Martyrum",
-"titre_fr": "Sts Clet et Marcellin Souverin Pontifes et Martyrs",
-"couleur": "Rouge",
+"comm": "Scriptura: Feria Secunda infra Hebdomadam IV post Octavam Paschæ",
+"titre_fr": "Ss. Clet et Marcellin, Papes et Martyrs",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria Secunda infra Hebdomadam IV post Octavam Paschæ"
+"couleur": "Rouge",
+"_moteur": {
+"titre_fr": "Sts Clet et Marcellin Souverin Pontifes et Martyrs",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Rouge"
+}
 },
 "2027-04-27": {
 "titre": "S. Petri Canisii Confessoris et Ecclesiæ Doctoris",
-"titre_fr": "S. Pierre Canisius Confesseur et Docteur de l'Eglise",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria Tertia infra Hebdomadam IV post Octavam Paschæ",
+"titre_fr": "S. Pierre Canisius Confesseur et Docteur de l’Église",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria Tertia infra Hebdomadam IV post Octavam Paschæ"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "S. Pierre Canisius Confesseur et Docteur de l'Eglise",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-04-28": {
 "titre": "S. Pauli a Cruce Confessoris",
@@ -1441,11 +1545,17 @@
 },
 "2027-05-04": {
 "titre": "S. Monicæ Viduæ",
-"titre_fr": "S. Monique Veuve",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria Tertia in Rogationibus",
+"titre_fr": "Ste Monique, Veuve",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria Tertia in Rogationibus"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "S. Monique Veuve",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-05-05": {
 "titre": "In Vigilia Ascensionis",
@@ -1489,11 +1599,17 @@
 },
 "2027-05-10": {
 "titre": "S. Antonini Episcopi et Confessoris",
-"titre_fr": "S. Atonin Evêque et Confesseur",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: Ss. Gordiani et Epimachi Martyrum",
+"titre_fr": "S. Antonin, Évêque et Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: Ss. Gordiani et Epimachi Martyrum"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "S. Atonin Evêque et Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-05-11": {
 "titre": "Ss. Philippi et Jacobi Apostolorum",
@@ -1505,19 +1621,31 @@
 },
 "2027-05-12": {
 "titre": "Ss. Nerei, Achillei et Domitillæ Virg. atque Pancratii Martyrum",
-"titre_fr": "SS. NÉRÉE, ACHILLÉE, LA VIERGE DOMITILLE, ET PANCRACE, Martyrs",
-"couleur": "Rouge",
+"comm": "Scriptura: Feria IV post Ascensionem",
+"titre_fr": "Ss. Nérée, Achillée, Domitille, Vierge, et Pancrace, Martyrs",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria IV post Ascensionem"
+"couleur": "Rouge",
+"_moteur": {
+"titre_fr": "SS. NÉRÉE, ACHILLÉE, LA VIERGE DOMITILLE, ET PANCRACE, Martyrs",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Rouge"
+}
 },
 "2027-05-13": {
 "titre": "S. Roberti Bellarmino Episcopi Confessoris et Ecclesiæ Doctoris",
-"titre_fr": "SAINT ROBERT BELLARMIN, ÉVÊQUE, CONFESSEUR ET DOCTEUR DE L’ÉGLISE",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria V infra Hebdomadam post Ascensionem",
+"titre_fr": "S. Robert Bellarmin, Évêque, Confesseur et Docteur de l’Église",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria V infra Hebdomadam post Ascensionem"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "SAINT ROBERT BELLARMIN, ÉVÊQUE, CONFESSEUR ET DOCTEUR DE L’ÉGLISE",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-05-14": {
 "titre": "Feria VI infra Hebdomadam post Ascensionem",
@@ -1561,11 +1689,18 @@
 },
 "2027-05-19": {
 "titre": "Feria Quarta Quattuor Temporum Pentecostes",
+"comm": "",
 "titre_fr": "Mercredi des Quatre-Temps de la Pentecôte",
-"couleur": "Rouge",
 "classe": "1re classe",
 "rang": 1,
-"comm": ""
+"couleur": "Rouge",
+"correction": "Gloria : octave de la Pentecôte",
+"_moteur": {
+"titre_fr": "Mercredi des Quatre-Temps de la Pentecôte",
+"classe": "1re classe",
+"rang": 1,
+"couleur": "Rouge"
+}
 },
 "2027-05-20": {
 "titre": "Die Quinta infra octavam Pentecostes",
@@ -1585,11 +1720,18 @@
 },
 "2027-05-22": {
 "titre": "Sabbato Quattuor Temporum Pentecostes",
+"comm": "",
 "titre_fr": "Samedi des Quatre-Temps de la Pentecôte",
-"couleur": "Rouge",
 "classe": "1re classe",
 "rang": 1,
-"comm": ""
+"couleur": "Rouge",
+"correction": "Gloria : octave de la Pentecôte",
+"_moteur": {
+"titre_fr": "Samedi des Quatre-Temps de la Pentecôte",
+"classe": "1re classe",
+"rang": 1,
+"couleur": "Rouge"
+}
 },
 "2027-05-23": {
 "titre": "Dominica Sanctissimæ Trinitatis",
@@ -1609,11 +1751,17 @@
 },
 "2027-05-25": {
 "titre": "S. Gregorii VII Papæ et Confessoris",
-"titre_fr": "S. Gregoire VII Pape et Confesseur",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: S. Urbanis Papæ et Martyris",
+"titre_fr": "S. Grégoire VII, Pape et Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: S. Urbanis Papæ et Martyris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "S. Gregoire VII Pape et Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-05-26": {
 "titre": "S. Philippi Neri Confessoris",
@@ -1665,11 +1813,17 @@
 },
 "2027-06-01": {
 "titre": "S. Angelæ Mericiæ Virginis",
-"titre_fr": "S. Angèle Mérici, Vierge",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria III infra Hebdomadam II post Octavam Pentecostes",
+"titre_fr": "Ste Angèle Merici, Vierge",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria III infra Hebdomadam II post Octavam Pentecostes"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "S. Angèle Mérici, Vierge",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-06-02": {
 "titre": "Feria IV infra Hebdomadam II post Octavam Pentecostes",
@@ -1697,11 +1851,17 @@
 },
 "2027-06-05": {
 "titre": "S. Bonifatii Episcopi et Martyris",
-"titre_fr": "S. Boniface Evêque et Martyr",
-"couleur": "Rouge",
+"comm": "Scriptura: Sabbato infra Hebdomadam II post Octavam Pentecostes",
+"titre_fr": "S. Boniface Évêque et Martyr",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Sabbato infra Hebdomadam II post Octavam Pentecostes"
+"couleur": "Rouge",
+"_moteur": {
+"titre_fr": "S. Boniface Evêque et Martyr",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Rouge"
+}
 },
 "2027-06-06": {
 "titre": "Dominica III Post Pentecosten",
@@ -1737,11 +1897,17 @@
 },
 "2027-06-10": {
 "titre": "S. Margaritæ Reginæ Viduæ",
-"titre_fr": "Ste Margarite Reine et Veuve",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria quinta infra Hebdomadam III post Octavam Pentecostes",
+"titre_fr": "Ste Marguerite, Reine et Veuve",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria quinta infra Hebdomadam III post Octavam Pentecostes"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "Ste Margarite Reine et Veuve",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-06-11": {
 "titre": "S. Barnabæ Apostoli",
@@ -1753,11 +1919,17 @@
 },
 "2027-06-12": {
 "titre": "S. Joannis a S. Facundo Confessoris",
-"titre_fr": "St Jean de S. Facond Confesseur",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: Ss. Basilidis, Cyrini, Naboris and Nazarii Martyrum",
+"titre_fr": "S. Jean de Saint-Facond, Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: Ss. Basilidis, Cyrini, Naboris and Nazarii Martyrum"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Jean de S. Facond Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-06-13": {
 "titre": "Dominica IV Post Pentecosten",
@@ -1801,19 +1973,31 @@
 },
 "2027-06-18": {
 "titre": "S. Ephræm Syri Confessoris et Ecclesiæ Doctoris",
-"titre_fr": "SAINT ÉPHREM LE SYRIEN Confesseur et Docteur de l'Eglise",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: SS. Marci et Marcelliani Martyrum",
+"titre_fr": "S. Éphrem le Syrien, Confesseur et Docteur de l’Église",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: SS. Marci et Marcelliani Martyrum"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "SAINT ÉPHREM LE SYRIEN Confesseur et Docteur de l'Eglise",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-06-19": {
 "titre": "S. Julianæ de Falconeriis Virginis",
-"titre_fr": "S. Julienne de Falconieri, Vierge",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: Ss. Gervasii et Protasii Martyrum",
+"titre_fr": "Ste Julienne Falconieri, Vierge",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: Ss. Gervasii et Protasii Martyrum"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "S. Julienne de Falconieri, Vierge",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-06-20": {
 "titre": "Dominica V Post Pentecosten",
@@ -1833,27 +2017,45 @@
 },
 "2027-06-22": {
 "titre": "S. Paulini Episcopi et Confessoris",
-"titre_fr": "S. Pauli de Nole, Evêque et Confesseur",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria tertia infra Hebdomadam V post Octavam Pentecostes",
+"titre_fr": "S. Paulin de Nole, Évêque et Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria tertia infra Hebdomadam V post Octavam Pentecostes"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "S. Pauli de Nole, Evêque et Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-06-23": {
 "titre": "In Vigilia S. Joannis Baptistæ",
-"titre_fr": "Vigile de la Nativité de St Jean Baptiste",
-"couleur": "Violet",
+"comm": "Scriptura: Feria quarta infra Hebdomadam V post Octavam Pentecostes",
+"titre_fr": "Vigile de la Nativité de saint Jean-Baptiste",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Scriptura: Feria quarta infra Hebdomadam V post Octavam Pentecostes"
+"couleur": "Violet",
+"_moteur": {
+"titre_fr": "Vigile de la Nativité de St Jean Baptiste",
+"classe": "2e classe",
+"rang": 2,
+"couleur": "Violet"
+}
 },
 "2027-06-24": {
 "titre": "In Nativitate S. Joannis Baptistæ",
-"titre_fr": "Nativité de Saint Jean Baptiste",
-"couleur": "Blanc",
+"comm": "",
+"titre_fr": "Nativité de saint Jean-Baptiste",
 "classe": "1re classe",
 "rang": 1,
-"comm": ""
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "Nativité de Saint Jean Baptiste",
+"classe": "1re classe",
+"rang": 1,
+"couleur": "Blanc"
+}
 },
 "2027-06-25": {
 "titre": "S. Gulielmi Abbatis",
@@ -1865,11 +2067,17 @@
 },
 "2027-06-26": {
 "titre": "Ss. Joannis et Pauli Martyrum",
-"titre_fr": "Sts. Jean et Paul Martyrs",
-"couleur": "Rouge",
+"comm": "Scriptura: Sabbato infra Hebdomadam V post Octavam Pentecostes",
+"titre_fr": "Sts Jean et Paul Martyrs",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Sabbato infra Hebdomadam V post Octavam Pentecostes"
+"couleur": "Rouge",
+"_moteur": {
+"titre_fr": "Sts. Jean et Paul Martyrs",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Rouge"
+}
 },
 "2027-06-27": {
 "titre": "Dominica VI Post Pentecosten",
@@ -1897,19 +2105,31 @@
 },
 "2027-06-30": {
 "titre": "In Commemoratione S. Pauli Apostoli",
-"titre_fr": "En la Commération du l'apôtre St. Paul",
-"couleur": "Rouge",
+"comm": "Scriptura: Feria quarta infra Hebdomadam VI post Octavam Pentecostes",
+"titre_fr": "Commémoraison de saint Paul, Apôtre",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria quarta infra Hebdomadam VI post Octavam Pentecostes"
+"couleur": "Rouge",
+"_moteur": {
+"titre_fr": "En la Commération du l'apôtre St. Paul",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Rouge"
+}
 },
 "2027-07-01": {
 "titre": "Pretiosissimi Sanguinis Domini Nostri Jesu Christi",
-"titre_fr": "Le Très Précieux Sang de Notre Seigneur Jésus-Christ",
-"couleur": "Rouge",
+"comm": "",
+"titre_fr": "Très Précieux Sang de Notre-Seigneur Jésus-Christ",
 "classe": "1re classe",
 "rang": 1,
-"comm": ""
+"couleur": "Rouge",
+"_moteur": {
+"titre_fr": "Le Très Précieux Sang de Notre Seigneur Jésus-Christ",
+"classe": "1re classe",
+"rang": 1,
+"couleur": "Rouge"
+}
 },
 "2027-07-02": {
 "titre": "In Visitatione B. Mariæ Virginis",
@@ -1961,11 +2181,17 @@
 },
 "2027-07-08": {
 "titre": "S. Elisabeth Reg. Portugaliæ Viduæ",
-"titre_fr": "Ste. Elisabeth Reine du Portugal veuve",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria quinta infra Hebdomadam VII post Octavam Pentecostes",
+"titre_fr": "Ste Élisabeth Reine du Portugal veuve",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria quinta infra Hebdomadam VII post Octavam Pentecostes"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "Ste. Elisabeth Reine du Portugal veuve",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-07-09": {
 "titre": "Feria sexta infra Hebdomadam VII post Octavam Pentecostes",
@@ -1977,11 +2203,17 @@
 },
 "2027-07-10": {
 "titre": "Ss. Septem Fratrum Martyrum, ac Rufinæ et Secundæ Virginum et Martyrum",
-"titre_fr": "Les saints Sept Frères Martys, et les saintes Rufine et Seconde, Vierges et Martyres",
-"couleur": "Rouge",
+"comm": "Scriptura: Sabbato II infra Hebdomadam VII post Octavam Pentecostes",
+"titre_fr": "Les sept Frères, Martyrs, et Stes Rufine et Seconde, Vierges et Martyres",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Sabbato II infra Hebdomadam VII post Octavam Pentecostes"
+"couleur": "Rouge",
+"_moteur": {
+"titre_fr": "Les saints Sept Frères Martys, et les saintes Rufine et Seconde, Vierges et Martyres",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Rouge"
+}
 },
 "2027-07-11": {
 "titre": "Dominica VIII Post Pentecosten",
@@ -1993,11 +2225,17 @@
 },
 "2027-07-12": {
 "titre": "S. Joannis Gualberti Abbatis",
-"titre_fr": "St. Jean Gualbert Abbé",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: Ss. Naboris et Felicis Martyrum",
+"titre_fr": "St Jean Gualbert Abbé",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: Ss. Naboris et Felicis Martyrum"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St. Jean Gualbert Abbé",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-07-13": {
 "titre": "Feria tertia infra Hebdomadam VIII post Octavam Pentecostes",
@@ -2009,11 +2247,17 @@
 },
 "2027-07-14": {
 "titre": "S. Bonaventuræ Episcopi Confessoris et Ecclesiæ Doctoris",
-"titre_fr": "St. Bonaventure Evêque Confesseur et Docteur de l'Eglise",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria quarta infra Hebdomadam VIII post Octavam Pentecostes",
+"titre_fr": "St Bonaventure Évêque Confesseur et Docteur de l’Église",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria quarta infra Hebdomadam VIII post Octavam Pentecostes"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St. Bonaventure Evêque Confesseur et Docteur de l'Eglise",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-07-15": {
 "titre": "S. Henrici Imperatoris Confessoris",
@@ -2081,11 +2325,17 @@
 },
 "2027-07-23": {
 "titre": "S. Apollinaris Episcopi et Martyris",
-"titre_fr": "St Apollinaire Evêque et martyr",
-"couleur": "Rouge",
+"comm": "Commemoratio ad Laudes tantum: S. Liborii Episcopi et Confessoris",
+"titre_fr": "St Apollinaire Évêque et martyr",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: S. Liborii Episcopi et Confessoris"
+"couleur": "Rouge",
+"_moteur": {
+"titre_fr": "St Apollinaire Evêque et martyr",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Rouge"
+}
 },
 "2027-07-24": {
 "titre": "Sanctæ Mariæ Sabbato",
@@ -2105,11 +2355,17 @@
 },
 "2027-07-26": {
 "titre": "S. Annæ Matris B.M.V.",
-"titre_fr": "Ste Anne, mère de la T.S. Vierge Marie",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria secunda infra Hebdomadam X post Octavam Pentecostes",
+"titre_fr": "Ste Anne, Mère de la Bienheureuse Vierge Marie",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Scriptura: Feria secunda infra Hebdomadam X post Octavam Pentecostes"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "Ste Anne, mère de la T.S. Vierge Marie",
+"classe": "2e classe",
+"rang": 2,
+"couleur": "Blanc"
+}
 },
 "2027-07-27": {
 "titre": "Feria tertia infra Hebdomadam X post Octavam Pentecostes",
@@ -2121,11 +2377,17 @@
 },
 "2027-07-28": {
 "titre": "Ss. Nazarii et Celsi Martyrum, Victoris I Papæ et Martyris ac Innocentii I Papæ et Confessoris",
-"titre_fr": "Sts Nazaire & Celse, martyrs, Victor, pape et martyr et Innocent Ier, pape et Confesseur",
-"couleur": "Rouge",
+"comm": "Scriptura: Feria quarta infra Hebdomadam X post Octavam Pentecostes",
+"titre_fr": "Ss. Nazaire et Celse, Martyrs, Victor Ier, Pape et Martyr, et Innocent Ier, Pape et Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria quarta infra Hebdomadam X post Octavam Pentecostes"
+"couleur": "Rouge",
+"_moteur": {
+"titre_fr": "Sts Nazaire & Celse, martyrs, Victor, pape et martyr et Innocent Ier, pape et Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Rouge"
+}
 },
 "2027-07-29": {
 "titre": "S. Marthæ Virginis",
@@ -2161,11 +2423,17 @@
 },
 "2027-08-02": {
 "titre": "S. Alfonsi Mariæ de Ligorio Episc. Conf. et Eccles. Doct.",
-"titre_fr": "St Alphonse Marie, Evêque, Confesseur et Docteur.",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: S. Stephani Papæ Martyris",
+"titre_fr": "S. Alphonse-Marie de Liguori, Évêque, Confesseur et Docteur de l’Église",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: S. Stephani Papæ Martyris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Alphonse Marie, Evêque, Confesseur et Docteur.",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-08-03": {
 "titre": "Feria tertia infra Hebdomadam XI post Octavam Pentecostes I. Augusti",
@@ -2273,19 +2541,31 @@
 },
 "2027-08-16": {
 "titre": "S. Joachim Confessoris, Patris B. M. V.",
-"titre_fr": "St Joachim, père de la B. M. V.",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria Secunda infra Hebdomadam XIII post Octavam Pentecostes III. Augusti",
+"titre_fr": "S. Joachim, Père de la Bienheureuse Vierge Marie",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Scriptura: Feria Secunda infra Hebdomadam XIII post Octavam Pentecostes III. Augusti"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Joachim, père de la B. M. V.",
+"classe": "2e classe",
+"rang": 2,
+"couleur": "Blanc"
+}
 },
 "2027-08-17": {
 "titre": "S. Hyacinthi Confessoris",
-"titre_fr": "St Hyacinte, Confesseur",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria Tertia infra Hebdomadam XIII post Octavam Pentecostes III. Augusti",
+"titre_fr": "S. Hyacinthe, Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria Tertia infra Hebdomadam XIII post Octavam Pentecostes III. Augusti"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Hyacinte, Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-08-18": {
 "titre": "Feria Quarta infra Hebdomadam XIII post Octavam Pentecostes III. Augusti",
@@ -2305,11 +2585,17 @@
 },
 "2027-08-20": {
 "titre": "S. Bernardi Abbatis et Ecclesiæ Doctoris",
-"titre_fr": "St Bernard, abbé et docteur de l’Eglise",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria Sexta infra Hebdomadam XIII post Octavam Pentecostes III. Augusti",
+"titre_fr": "St Bernard, abbé et docteur de l’Église",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria Sexta infra Hebdomadam XIII post Octavam Pentecostes III. Augusti"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Bernard, abbé et docteur de l’Eglise",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-08-21": {
 "titre": "S. Joannæ Franciscæ Frémiot de Chantal Viduæ",
@@ -2321,19 +2607,32 @@
 },
 "2027-08-22": {
 "titre": "Immaculati Cordis Beatæ Mariæ Virginis",
-"titre_fr": "Cœur Immaculé de la Bienheureuse Vierge Marie",
-"couleur": "Blanc",
+"comm": "Commemoratio: Dominica XIV Post Pentecosten IV. Augusti",
+"titre_fr": "14e dimanche après la Pentecôte",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Commemoratio: Dominica XIV Post Pentecosten IV. Augusti"
+"couleur": "Vert",
+"correction": "Le dimanche l’emporte ; Cœur immaculé de Marie en commémoraison",
+"_moteur": {
+"titre_fr": "Cœur Immaculé de la Bienheureuse Vierge Marie",
+"classe": "2e classe",
+"rang": 2,
+"couleur": "Blanc"
+}
 },
 "2027-08-23": {
 "titre": "S. Philippi Benitii Confessoris",
-"titre_fr": "St Philippe Béniti Confesseur",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria Secunda infra Hebdomadam XIV post Octavam Pentecostes IV. Augusti",
+"titre_fr": "S. Philippe Benizi, Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria Secunda infra Hebdomadam XIV post Octavam Pentecostes IV. Augusti"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Philippe Béniti Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-08-24": {
 "titre": "S. Bartholomæi Apostoli",
@@ -2369,11 +2668,17 @@
 },
 "2027-08-28": {
 "titre": "S. Augustini Episcopi et Confessoris et Ecclesiæ Doctoris",
-"titre_fr": "St Augustin, Evêque, Confesseur et Docteur de l’Eglise",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: S. Hermetis Martyris",
+"titre_fr": "St Augustin, Évêque, Confesseur et Docteur de l’Église",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: S. Hermetis Martyris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Augustin, Evêque, Confesseur et Docteur de l’Eglise",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-08-29": {
 "titre": "Dominica XV Post Pentecosten V. Augusti",
@@ -2409,11 +2714,17 @@
 },
 "2027-09-02": {
 "titre": "S. Stephani Hungariæ Regis Confessoris",
-"titre_fr": "St Etienne Roi et Confesseur",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria Quinta infra Hebdomadam XV post Octavam Pentecostes V. Augusti",
+"titre_fr": "St Étienne Roi et Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria Quinta infra Hebdomadam XV post Octavam Pentecostes V. Augusti"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Etienne Roi et Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-09-03": {
 "titre": "S. Pii X Papæ Confessoris",
@@ -2521,11 +2832,17 @@
 },
 "2027-09-16": {
 "titre": "Ss. Cornelii Papæ et Cypriani Episcopi, Martyrum",
-"titre_fr": "Sts Corneille, Pape, et Cyprien, Evêque, martyrs",
-"couleur": "Rouge",
+"comm": "Commemoratio ad Laudes tantum: Ss. Euphemiæ, Luciæ et Geminiani Martyrum",
+"titre_fr": "Sts Corneille, Pape, et Cyprien, Évêque, martyrs",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: Ss. Euphemiæ, Luciæ et Geminiani Martyrum"
+"couleur": "Rouge",
+"_moteur": {
+"titre_fr": "Sts Corneille, Pape, et Cyprien, Evêque, martyrs",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Rouge"
+}
 },
 "2027-09-17": {
 "titre": "Feria Sexta infra Hebdomadam XVII post Octavam Pentecostes II. Septembris",
@@ -2561,11 +2878,17 @@
 },
 "2027-09-21": {
 "titre": "S. Matthæi Apostoli et Evangelistæ",
-"titre_fr": "St Matthieu, Apôtre et Evangéliste",
-"couleur": "Rouge",
+"comm": "Scriptura: Feria Tertia infra Hebdomadam XVIII post Octavam Pentecostes III. Septembris",
+"titre_fr": "St Matthieu, Apôtre et Évangéliste",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Scriptura: Feria Tertia infra Hebdomadam XVIII post Octavam Pentecostes III. Septembris"
+"couleur": "Rouge",
+"_moteur": {
+"titre_fr": "St Matthieu, Apôtre et Evangéliste",
+"classe": "2e classe",
+"rang": 2,
+"couleur": "Rouge"
+}
 },
 "2027-09-22": {
 "titre": "Feria Quarta Quattuor Temporum Septembris",
@@ -2633,11 +2956,17 @@
 },
 "2027-09-30": {
 "titre": "S. Hieronymi Presbyteris Confessoris et Ecclesiæ Doctoris",
-"titre_fr": "St Jérôme, Confesseur et Docteur de l'Eglise",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria Quinta infra Hebdomadam XIX post Octavam Pentecostes IV. Septembris",
+"titre_fr": "St Jérôme, Confesseur et Docteur de l’Église",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria Quinta infra Hebdomadam XIX post Octavam Pentecostes IV. Septembris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Jérôme, Confesseur et Docteur de l'Eglise",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-10-01": {
 "titre": "Feria Sexta infra Hebdomadam XIX post Octavam Pentecostes IV. Septembris",
@@ -2737,11 +3066,17 @@
 },
 "2027-10-13": {
 "titre": "S. Eduardi Regis Confessoris",
-"titre_fr": "St Edouard, Roi et Confesseur",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria Quarta infra Hebdomadam XXI post Octavam Pentecostes II. Octobris",
+"titre_fr": "St Édouard, Roi et Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria Quarta infra Hebdomadam XXI post Octavam Pentecostes II. Octobris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Edouard, Roi et Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-10-14": {
 "titre": "S. Callisti Papæ et Martyris",
@@ -2777,11 +3112,17 @@
 },
 "2027-10-18": {
 "titre": "S. Lucæ Evangelistæ",
-"titre_fr": "St Luc, Evangéliste",
-"couleur": "Rouge",
+"comm": "Scriptura: Feria Secunda infra Hebdomadam XXII post Octavam Pentecostes III. Octobris",
+"titre_fr": "St Luc, Évangéliste",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Scriptura: Feria Secunda infra Hebdomadam XXII post Octavam Pentecostes III. Octobris"
+"couleur": "Rouge",
+"_moteur": {
+"titre_fr": "St Luc, Evangéliste",
+"classe": "2e classe",
+"rang": 2,
+"couleur": "Rouge"
+}
 },
 "2027-10-19": {
 "titre": "S. Petri de Alcantara Confessoris",
@@ -2817,11 +3158,17 @@
 },
 "2027-10-23": {
 "titre": "S. Antonii Mariæ Claret Episcopi et Confessoris",
-"titre_fr": "St Antoine-Marie Claret, Evêque et Confesseur",
-"couleur": "Blanc",
+"comm": "Scriptura: Sabbato infra Hebdomadam XXII post Octavam Pentecostes III. Octobris",
+"titre_fr": "St Antoine-Marie Claret, Évêque et Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Sabbato infra Hebdomadam XXII post Octavam Pentecostes III. Octobris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Antoine-Marie Claret, Evêque et Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-10-24": {
 "titre": "Dominica XXIII Post Pentecosten IV. Octobris",
@@ -2913,11 +3260,17 @@
 },
 "2027-11-04": {
 "titre": "S. Caroli Episcopi et Confessoris",
-"titre_fr": "St Charles Evêque et Confesseur",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: Ss. Mart. Vitalis et Agricolæ",
+"titre_fr": "St Charles Évêque et Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: Ss. Mart. Vitalis et Agricolæ"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Charles Evêque et Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-11-05": {
 "titre": "Feria VI infra Hebdomadam IV quæ superfuit post Epiphaniam V. Octobris",
@@ -2961,19 +3314,31 @@
 },
 "2027-11-10": {
 "titre": "S. Andreæ Avellini Confessoris",
-"titre_fr": "St. André Avellin Confesseur",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: Ss. Tryphonis, Respicii, et Nymphæ Virg., Martyrum",
+"titre_fr": "St André Avellin Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: Ss. Tryphonis, Respicii, et Nymphæ Virg., Martyrum"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St. André Avellin Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-11-11": {
 "titre": "S. Martini Episcopi et Confessoris",
-"titre_fr": "St Martin, Evêque et Confesseur",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: S. Mennæ Martyris",
+"titre_fr": "St Martin, Évêque et Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: S. Mennæ Martyris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Martin, Evêque et Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-11-12": {
 "titre": "S. Martini Papæ et Martyris",
@@ -3001,11 +3366,17 @@
 },
 "2027-11-15": {
 "titre": "S. Alberti Magni Episcopi Confessoris et Ecclesiæ Doctoris",
-"titre_fr": "St. Albert le Grand, Evêque Confesseur et Docteur de l'Eglise",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria II infra Hebdomadam VI quæ superfuit post Epiphaniam IV. Novembris",
+"titre_fr": "St Albert le Grand, Évêque Confesseur et Docteur de l’Église",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria II infra Hebdomadam VI quæ superfuit post Epiphaniam IV. Novembris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St. Albert le Grand, Evêque Confesseur et Docteur de l'Eglise",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-11-16": {
 "titre": "Beatæ Mariæ Virginis Matris Misericordiæ",
@@ -3017,11 +3388,17 @@
 },
 "2027-11-17": {
 "titre": "S. Gregorii Thaumaturgi Episcopi et Confessoris",
-"titre_fr": "St. Grégoire Thaumaturge Evêque et Confesseur",
-"couleur": "Blanc",
+"comm": "Scriptura: Feria IV infra Hebdomadam VI quæ superfuit post Epiphaniam IV. Novembris",
+"titre_fr": "St Grégoire Thaumaturge Évêque et Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Feria IV infra Hebdomadam VI quæ superfuit post Epiphaniam IV. Novembris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St. Grégoire Thaumaturge Evêque et Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-11-18": {
 "titre": "In Dedicatione Basilicarum Ss. Apostolorum Petri et Pauli",
@@ -3033,19 +3410,31 @@
 },
 "2027-11-19": {
 "titre": "S. Elisabeth Viduæ",
-"titre_fr": "Ste. Elisabeth Veuve",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: S. Pontiani Papæ et Martyris",
+"titre_fr": "Ste Élisabeth Veuve",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: S. Pontiani Papæ et Martyris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "Ste. Elisabeth Veuve",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-11-20": {
 "titre": "S. Felicis de Valois Confessoris",
-"titre_fr": "St. Félix de Valois Confesseur",
-"couleur": "Blanc",
+"comm": "Scriptura: Sabbato infra Hebdomadam VI quæ superfuit post Epiphaniam IV. Novembris",
+"titre_fr": "St Félix de Valois Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Scriptura: Sabbato infra Hebdomadam VI quæ superfuit post Epiphaniam IV. Novembris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St. Félix de Valois Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-11-21": {
 "titre": "Dominica XXIV et ultima Post Pentecosten V. Novembris",
@@ -3073,11 +3462,17 @@
 },
 "2027-11-24": {
 "titre": "S. Joannis a Cruce Confessoris et Ecclesiæ Doctoris",
-"titre_fr": "St. Jean de la Croix Confesseur et Docteur de l'Eglise",
-"couleur": "Blanc",
+"comm": "Commemoratio ad Laudes tantum: S. Chrysogoni Martyris",
+"titre_fr": "St Jean de la Croix Confesseur et Docteur de l’Église",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio ad Laudes tantum: S. Chrysogoni Martyris"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St. Jean de la Croix Confesseur et Docteur de l'Eglise",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-11-25": {
 "titre": "S. Catharinæ Virginis et Martyris",
@@ -3153,11 +3548,17 @@
 },
 "2027-12-04": {
 "titre": "S. Petri Chrysologi Episcopi Confessoris et Ecclesiæ Doctoris",
-"titre_fr": "St Pierre Chrysologue Evêque Confesseur et Docteur de l'Eglise",
-"couleur": "Blanc",
+"comm": "Commemoratio: Sabbato infra Hebdomadam I Adventus",
+"titre_fr": "St Pierre Chrysologue Évêque Confesseur et Docteur de l’Église",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio: Sabbato infra Hebdomadam I Adventus"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Pierre Chrysologue Evêque Confesseur et Docteur de l'Eglise",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-12-05": {
 "titre": "Dominica II Adventus",
@@ -3169,19 +3570,31 @@
 },
 "2027-12-06": {
 "titre": "S. Nicolai Episcopi et Confessoris",
-"titre_fr": "St Nicolas Evêque et Confesseur",
-"couleur": "Blanc",
+"comm": "Commemoratio: Feria II infra Hebdomadam II Adventus",
+"titre_fr": "St Nicolas Évêque et Confesseur",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio: Feria II infra Hebdomadam II Adventus"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Nicolas Evêque et Confesseur",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-12-07": {
 "titre": "S. Ambrosii Episcopi Confessoris et Ecclesiæ Doctoris",
-"titre_fr": "St Ambroise Evêque Confesseur et Docteur de l'Eglise",
-"couleur": "Blanc",
+"comm": "Commemoratio: Feria III infra Hebdomadam II Adventus",
+"titre_fr": "St Ambroise Évêque Confesseur et Docteur de l’Église",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio: Feria III infra Hebdomadam II Adventus"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Ambroise Evêque Confesseur et Docteur de l'Eglise",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Blanc"
+}
 },
 "2027-12-08": {
 "titre": "In Conceptione Immaculata Beatæ Mariæ Virginis",
@@ -3249,11 +3662,17 @@
 },
 "2027-12-16": {
 "titre": "S. Eusebii Episcopi et Martyris",
-"titre_fr": "Ste Eusebe Evêque et Martyre",
-"couleur": "Rouge",
+"comm": "Commemoratio: Feria V infra Hebdomadam III Adventus",
+"titre_fr": "Ste Eusebe Évêque et Martyre",
 "classe": "3e classe",
 "rang": 3,
-"comm": "Commemoratio: Feria V infra Hebdomadam III Adventus"
+"couleur": "Rouge",
+"_moteur": {
+"titre_fr": "Ste Eusebe Evêque et Martyre",
+"classe": "3e classe",
+"rang": 3,
+"couleur": "Rouge"
+}
 },
 "2027-12-17": {
 "titre": "Feria VI Quattuor Temporum in Adventu",
@@ -3337,19 +3756,32 @@
 },
 "2027-12-27": {
 "titre": "S. Joannis Apostoli et Evangelistæ",
-"titre_fr": "St Jean Apôtre et Evangéliste",
-"couleur": "Blanc",
+"comm": "Commemoratio: Diei III infra Octavam Nativitatis",
+"titre_fr": "St Jean Apôtre et Évangéliste",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Commemoratio: Diei III infra Octavam Nativitatis"
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "St Jean Apôtre et Evangéliste",
+"classe": "2e classe",
+"rang": 2,
+"couleur": "Blanc"
+}
 },
 "2027-12-28": {
 "titre": "Diei IV infra Octavam Nativitatis",
-"titre_fr": "IVème jour de l'octave de la Nativité",
-"couleur": "Blanc",
+"comm": "Commemoratio : Ss. Innocentium",
+"titre_fr": "Ss. Innocents, Martyrs",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Commemoratio : Ss. Innocentium"
+"couleur": "Rouge",
+"correction": "Missel de 1962 (le moteur donne le 4e jour de l’octave)",
+"_moteur": {
+"titre_fr": "IVème jour de l'octave de la Nativité",
+"classe": "2e classe",
+"rang": 2,
+"couleur": "Blanc"
+}
 },
 "2027-12-29": {
 "titre": "Die V infra Octavam Nativitatis",
@@ -3361,11 +3793,17 @@
 },
 "2027-12-30": {
 "titre": "Die VI infra Octavam Nativitatis",
-"titre_fr": "VIème jour de l'octave de la Nativité",
-"couleur": "Blanc",
+"comm": "",
+"titre_fr": "6e jour dans l’octave de la Nativité",
 "classe": "2e classe",
 "rang": 2,
-"comm": ""
+"couleur": "Blanc",
+"_moteur": {
+"titre_fr": "VIème jour de l'octave de la Nativité",
+"classe": "2e classe",
+"rang": 2,
+"couleur": "Blanc"
+}
 },
 "2027-12-31": {
 "titre": "Die VII infra Octavam Nativitatis",

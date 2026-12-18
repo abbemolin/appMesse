@@ -64,6 +64,9 @@ jobs:
           echo "Jours : ${{ steps.jours.outputs.dates }}"
           python3 tools/breviaire/generate.py --do-root _do/web --out data/breviaire --dates "${{ steps.jours.outputs.dates }}"
           python3 tools/messe/generate.py --do-root _do/web --dates "${{ steps.jours.outputs.dates }}"
+      - name: Corrections de l'ordo et titres corrigés
+        if: steps.jours.outputs.dates != ''
+        run: python3 tools/propre/ordo.py && python3 tools/propre/releve.py
       - name: Publier
         if: always() && steps.jours.outputs.dates != ''
         run: |

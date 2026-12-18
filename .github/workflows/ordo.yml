@@ -1,0 +1,46 @@
+name: Corrections de l'ordo
+
+# Après une modification de propre/ordo.json (page « Règles de l'ordo » du secrétariat) :
+# corrections de jours et titres corrigés appliqués au calendrier, à la messe et aux offices (sans recalcul du moteur).
+on:
+  push:
+    branches: [main]
+    paths: ["propre/ordo.json", "tools/propre/ordo.py"]
+  schedule:
+    - cron: "17 4 1 * *"   # chaque mois : relevé de l'ordo à jour (nouveaux jours douteux signalés aux prêtres)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: generation
+  cancel-in-progress: false
+
+jobs:
+  appliquer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Appliquer
+        run: python3 tools/propre/ordo.py && python3 tools/propre/releve.py
+      - name: Publier
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/messe data/breviaire
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -qm "Ordo : corrections et titres appliqués"
+          for essai in 1 2 3 4 5; do
+            if git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME"; then
+              # Un envoi fait par l'action ne relance pas la mise en ligne : on la demande
+              gh workflow run deploy.yml --ref "$GITHUB_REF_NAME"
+              exit 0
+            fi
+            sleep $(( essai * 30 ))
+          done
+          exit 1
