@@ -59,13 +59,15 @@ jobs:
             python3 tools/breviaire/generate.py --do-root _do/web --out data/breviaire \
               --from "${DEBUT:-$(date +%F)}" --to "${FIN:-$(( $(date +%Y) + 1 ))-12-31}"
           fi
+      - name: Corrections de l'ordo et titres corrigés
+        run: python3 tools/propre/ordo.py && python3 tools/propre/releve.py
       - name: Publier
         if: always()
         run: |
           rm -rf _do
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/breviaire
+          git add data/breviaire data/messe
           git diff --cached --quiet || git commit -qm "Bréviaire : offices générés"
           for essai in 1 2 3 4 5; do
             git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
