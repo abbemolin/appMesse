@@ -1407,11 +1407,11 @@
 },
 "2027-04-19": {
 "titre": "S. Leonis IX Papæ Confessoris",
+"comm": "Scriptura: Feria Secunda infra Hebdomadam III post Octavam Paschæ",
 "titre_fr": "Saint Léon IX, pape",
-"couleur": "Blanc",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Scriptura: Feria Secunda infra Hebdomadam III post Octavam Paschæ",
+"couleur": "Blanc",
 "correction": "Credo à une fête de 2e classe qui n'est ni du Seigneur, ni de la Vierge, ni d'un Apôtre",
 "_moteur": {
 "titre_fr": "Saint Léon IX, pape",
@@ -2320,7 +2320,14 @@
 "couleur": "Blanc",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Commemoratio ad Laudes tantum: S. Laurentii a Brundusio Confessoris et Ecclesiæ Doctoris"
+"comm": "Commemoratio ad Laudes tantum: S. Laurentii a Brundusio Confessoris et Ecclesiæ Doctoris",
+"correction": "Credo à une fête de 2e classe qui n'est ni du Seigneur, ni de la Vierge, ni d'un Apôtre",
+"_moteur": {
+"titre_fr": "Saint Arbogast, évêque, patron du diocèse",
+"classe": "2e classe",
+"rang": 2,
+"couleur": "Blanc"
+}
 },
 "2027-07-22": {
 "titre": "S. Mariæ Magdalenæ Pœnitentis",
@@ -2504,7 +2511,14 @@
 "couleur": "Rouge",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Scriptura: Feria Tertia infra Hebdomadam XII post Octavam Pentecostes II. Augusti"
+"comm": "Scriptura: Feria Tertia infra Hebdomadam XII post Octavam Pentecostes II. Augusti",
+"correction": "Credo à une fête de 2e classe qui n'est ni du Seigneur, ni de la Vierge, ni d'un Apôtre",
+"_moteur": {
+"titre_fr": "St Laurent, Martyr",
+"classe": "2e classe",
+"rang": 2,
+"couleur": "Rouge"
+}
 },
 "2027-08-11": {
 "titre": "Feria Quarta infra Hebdomadam XII post Octavam Pentecostes II. Augusti",
@@ -3535,7 +3549,14 @@
 "couleur": "Blanc",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Commemoratio: Feria IV infra Hebdomadam I Adventus"
+"comm": "Commemoratio: Feria IV infra Hebdomadam I Adventus",
+"correction": "Credo à une fête de 2e classe qui n'est ni du Seigneur, ni de la Vierge, ni d'un Apôtre",
+"_moteur": {
+"titre_fr": "Saint Charles de Foucauld, prêtre",
+"classe": "2e classe",
+"rang": 2,
+"couleur": "Blanc"
+}
 },
 "2027-12-02": {
 "titre": "S. Bibianæ Virginis et Martyris",
@@ -3649,7 +3670,14 @@
 "couleur": "Blanc",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Commemoratio: Feria II infra Hebdomadam III Adventus"
+"comm": "Commemoratio: Feria II infra Hebdomadam III Adventus",
+"correction": "Credo à une fête de 2e classe qui n'est ni du Seigneur, ni de la Vierge, ni d'un Apôtre",
+"_moteur": {
+"titre_fr": "Sainte Odile, abbesse, patronne de l’Alsace",
+"classe": "2e classe",
+"rang": 2,
+"couleur": "Blanc"
+}
 },
 "2027-12-14": {
 "titre": "Feria III infra Hebdomadam III Adventus",

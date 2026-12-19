@@ -1,27 +1,6 @@
 {
- "calcule": "2026-12-18T18:01:36+00:00",
- "du": "2026-12-18",
- "au": "2028-01-22",
- "jours": [
-  {
-   "date": "2027-07-21",
-   "fete": "Saint Arbogast, évêque, patron du diocèse",
-   "probleme": "Credo à une fête de 2e classe qui n'est ni du Seigneur, ni de la Vierge, ni d'un Apôtre"
-  },
-  {
-   "date": "2027-08-10",
-   "fete": "St Laurent, Martyr",
-   "probleme": "Credo à une fête de 2e classe qui n'est ni du Seigneur, ni de la Vierge, ni d'un Apôtre"
-  },
-  {
-   "date": "2027-12-01",
-   "fete": "Saint Charles de Foucauld, prêtre",
-   "probleme": "Credo à une fête de 2e classe qui n'est ni du Seigneur, ni de la Vierge, ni d'un Apôtre"
-  },
-  {
-   "date": "2027-12-13",
-   "fete": "Sainte Odile, abbesse, patronne de l’Alsace",
-   "probleme": "Credo à une fête de 2e classe qui n'est ni du Seigneur, ni de la Vierge, ni d'un Apôtre"
-  }
- ]
+ "calcule": "2026-12-19T07:12:14+00:00",
+ "du": "2026-12-19",
+ "au": "2028-01-23",
+ "jours": []
 }
