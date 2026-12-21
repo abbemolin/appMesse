@@ -24,9 +24,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Inject Brevo API key
-        run: |
-          echo "window.BREVO_API_KEY = '${{ secrets.BREVO_API_KEY }}';" > config.local.js
+      # Jamais de clé secrète ici : tout ce qui est mis en ligne est public. La newsletter part du secrétariat.
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
