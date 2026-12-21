@@ -3,13 +3,10 @@
     const isAccueil    = href.includes('accueil') || href.endsWith('/') || href.endsWith('index.html');
     const isCalendrier = href.includes('calendrier.html');
     const isIntentions = href.includes('intentions');
-    const isAnnonces   = href.includes('annonces');
-    const isSemaine    = href.includes('calendrier_semaine');
     const isBible      = href.includes('bible.html');
     const isBreviaire  = href.includes('breviaire.html');
-    const isNewsletter = href.includes('newsletter.html');
     // "Plus" actif si on est sur une des pages secondaires
-    const isPlus = isIntentions || isAnnonces || isSemaine || isNewsletter;
+    const isPlus = isIntentions;
 
     const menuHTML = `
     <style>
@@ -124,25 +121,6 @@
                 </svg></span>
                 <span class="nav-panel-label">Gérer</span>
             </a>
-            <a href="annonces.html" class="nav-panel-item ${isAnnonces ? 'active' : ''}" onclick="navTogglePlus(false)">
-                <span class="nav-svg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
-                </svg></span>
-                <span class="nav-panel-label">Annonces</span>
-            </a>
-            <a href="calendrier_semaine.html" class="nav-panel-item ${isSemaine ? 'active' : ''}" onclick="navTogglePlus(false)">
-                <span class="nav-svg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-                    <rect x="3" y="4" width="18" height="18" rx="1"/><path d="M16 2v4M8 2v4M3 10h18"/>
-                    <path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/>
-                </svg></span>
-                <span class="nav-panel-label">Semaine</span>
-            </a>
-            <a href="newsletter.html" class="nav-panel-item ${isNewsletter ? 'active' : ''}" onclick="navTogglePlus(false)">
-                <span class="nav-svg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-                    <rect x="2" y="4" width="20" height="16" rx="1"/><polyline points="2,4 12,13 22,4"/>
-                </svg></span>
-                <span class="nav-panel-label">Newsletter</span>
-            </a>
             <button class="nav-panel-refresh" id="btn-nav-refresh" onclick="navRefresh(); navTogglePlus(false);" title="Actualiser">
                 <span class="nav-svg" id="nav-refresh-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
                     <path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5"/>
@@ -246,10 +224,7 @@ function navRefresh() {
     const href = window.location.href;
     let fn = null;
     if      (href.includes('intentions'))         fn = window.chargerDemandes;
-    else if (href.includes('annonces'))           fn = window.charger;
-    else if (href.includes('calendrier_semaine')) fn = window.chargerSemaine;
     else if (href.includes('calendrier.html'))    fn = window.chargerAgenda;
-    else if (href.includes('newsletter'))         fn = window.chargerNewsletter;
     else if (href.includes('accueil') || href.endsWith('/') || href.endsWith('index.html'))
                                                   fn = window.initDashboard;
 
