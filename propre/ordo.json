@@ -88,5 +88,15 @@
   "Nativité de Saint Jean Baptiste": "Nativité de saint Jean-Baptiste",
   "Vigile de la Nativité de St Jean Baptiste": "Vigile de la Nativité de saint Jean-Baptiste",
   "St Jean de S. Facond Confesseur": "S. Jean de Saint-Facond, Confesseur"
- }
+ },
+ "remplacements": [
+  {
+   "date": "2027-01-03",
+   "messe": "2027-01-06",
+   "fete": "Épiphanie de Notre-Seigneur",
+   "classe": "1re classe",
+   "couleur": "Blanc",
+   "note": "Épiphanie célébrée le dimanche 3 janvier 2027 ; le Saint Nom de Jésus n'est pas célébré cette année"
+  }
+ ]
 }

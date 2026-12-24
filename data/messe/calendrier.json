@@ -553,11 +553,18 @@
 },
 "2027-01-03": {
 "titre": "Sanctissimi Nominis Jesu",
-"titre_fr": "Très Saint Nom de Jésus",
+"comm": "",
+"titre_fr": "Épiphanie de Notre-Seigneur",
+"classe": "1re classe",
+"rang": 1,
 "couleur": "Blanc",
+"correction": "Épiphanie célébrée le dimanche 3 janvier 2027 ; le Saint Nom de Jésus n'est pas célébré cette année",
+"_moteur": {
+"titre_fr": "Très Saint Nom de Jésus",
 "classe": "2e classe",
 "rang": 2,
-"comm": ""
+"couleur": "Blanc"
+}
 },
 "2027-01-04": {
 "titre": "Die Quarta Januarii",
@@ -2316,11 +2323,11 @@
 },
 "2027-07-21": {
 "titre": "S. Arbogasti Episcopi Confessoris",
+"comm": "Commemoratio ad Laudes tantum: S. Laurentii a Brundusio Confessoris et Ecclesiæ Doctoris",
 "titre_fr": "Saint Arbogast, évêque, patron du diocèse",
-"couleur": "Blanc",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Commemoratio ad Laudes tantum: S. Laurentii a Brundusio Confessoris et Ecclesiæ Doctoris",
+"couleur": "Blanc",
 "correction": "Credo à une fête de 2e classe qui n'est ni du Seigneur, ni de la Vierge, ni d'un Apôtre",
 "_moteur": {
 "titre_fr": "Saint Arbogast, évêque, patron du diocèse",
@@ -2507,11 +2514,11 @@
 },
 "2027-08-10": {
 "titre": "S. Laurentii Martyris",
+"comm": "Scriptura: Feria Tertia infra Hebdomadam XII post Octavam Pentecostes II. Augusti",
 "titre_fr": "St Laurent, Martyr",
-"couleur": "Rouge",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Scriptura: Feria Tertia infra Hebdomadam XII post Octavam Pentecostes II. Augusti",
+"couleur": "Rouge",
 "correction": "Credo à une fête de 2e classe qui n'est ni du Seigneur, ni de la Vierge, ni d'un Apôtre",
 "_moteur": {
 "titre_fr": "St Laurent, Martyr",
@@ -3545,11 +3552,11 @@
 },
 "2027-12-01": {
 "titre": "S. Caroli de Foucauld Presbyteri",
+"comm": "Commemoratio: Feria IV infra Hebdomadam I Adventus",
 "titre_fr": "Saint Charles de Foucauld, prêtre",
-"couleur": "Blanc",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Commemoratio: Feria IV infra Hebdomadam I Adventus",
+"couleur": "Blanc",
 "correction": "Credo à une fête de 2e classe qui n'est ni du Seigneur, ni de la Vierge, ni d'un Apôtre",
 "_moteur": {
 "titre_fr": "Saint Charles de Foucauld, prêtre",
@@ -3666,11 +3673,11 @@
 },
 "2027-12-13": {
 "titre": "S. Odiliæ Abbatissæ Virginis",
+"comm": "Commemoratio: Feria II infra Hebdomadam III Adventus",
 "titre_fr": "Sainte Odile, abbesse, patronne de l’Alsace",
-"couleur": "Blanc",
 "classe": "2e classe",
 "rang": 2,
-"comm": "Commemoratio: Feria II infra Hebdomadam III Adventus",
+"couleur": "Blanc",
 "correction": "Credo à une fête de 2e classe qui n'est ni du Seigneur, ni de la Vierge, ni d'un Apôtre",
 "_moteur": {
 "titre_fr": "Sainte Odile, abbesse, patronne de l’Alsace",

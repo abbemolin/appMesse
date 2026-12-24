@@ -4,6 +4,10 @@
 propre/ordo.json (écrit par la page « Règles de l'ordo » du secrétariat) :
   corrections : [{ date: 'AAAA-MM-JJ' ou 'MM-JJ' (chaque année), fete, classe, couleur, gloria, credo, preface, note }]
   titres      : { titre du moteur : titre corrigé }
+  remplacements : [{ date: 'AAAA-MM-JJ', messe: 'AAAA-MM-JJ', fete, classe, couleur, note }]
+                ce jour-là, on célèbre la messe d'un autre jour (ex. Épiphanie le dimanche 3 janvier 2027) :
+                en-tête corrigé comme une correction, et messes du jour remplacées par celles de « messe ».
+                Clé à part : le secrétariat ne réécrit que « corrections ».
 
 Modifié : data/messe/calendrier.json et calendrier.js (titre_fr, classe, rang, couleur, correction),
 le haut des fichiers data/messe/AAAA/MM-JJ.json (mêmes champs) et les titres des messes et des offices.
@@ -60,6 +64,9 @@ def corriger_entree(iso, e, corrections, titres):
 def main(racine=RACINE):
     ordo = json.loads((racine / "propre" / "ordo.json").read_text(encoding="utf-8"))
     corrections = {c["date"]: c for c in ordo.get("corrections", []) if c.get("date")}
+    remplacements = {r["date"]: r for r in ordo.get("remplacements", []) if r.get("date") and r.get("messe")}
+    for d, r in remplacements.items():   # l'en-tête du jour suit la messe célébrée
+        corrections[d] = {**corrections.get(d, {}), **{k: v for k, v in r.items() if k in ("fete", "classe", "couleur", "note")}}
     titres = ordo.get("titres", {})
     messe = racine / "data" / "messe"
     cal_path = messe / "calendrier.json"
@@ -74,6 +81,15 @@ def main(racine=RACINE):
     for p in sorted(messe.glob("[0-9][0-9][0-9][0-9]/*.json")):
         f = json.loads(p.read_text(encoding="utf-8"))
         texte = json.dumps(f, ensure_ascii=False, separators=(",", ":"))
+        if "_messes_moteur" in f:   # rétablir les messes calculées avant d'appliquer un remplacement
+            f["messes"], f["principal"], f["comm"] = f.pop("_messes_moteur")
+        r = remplacements.get(f.get("date", ""))
+        if r:
+            src = messe / r["messe"][:4] / (r["messe"][5:] + ".json")
+            if src.exists():
+                g = json.loads(src.read_text(encoding="utf-8"))
+                f["_messes_moteur"] = [f.get("messes", []), f.get("principal", 0), f.get("comm", "")]
+                f["messes"], f["principal"], f["comm"] = g.get("messes", []), g.get("principal", 0), g.get("comm", "")
         corriger_entree(f.get("date", ""), f, corrections, titres)
         for m in f.get("messes", []):
             m["titre_fr"] = titre(m.get("titre_fr"), titres)
