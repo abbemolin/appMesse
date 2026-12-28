@@ -5,22 +5,56 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Premier servi</title>
 <style>
-body{margin:0;background:#16264A;color:#F7F2E7;font-family:system-ui,sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center}
-main{max-width:460px;padding:32px 26px}
-h1{font-family:Georgia,serif;font-size:36px;margin:0}
-.dev{color:#C9A24B;font-family:Georgia,serif;font-style:italic;font-size:18px;margin:10px 0 22px;line-height:1.4}
-p{line-height:1.55}
-a.btn{display:block;background:#C9A24B;color:#16264A;text-decoration:none;text-align:center;font-weight:600;font-size:17px;padding:15px;border-radius:28px;margin:26px 0 18px}
-small{opacity:.8;line-height:1.5;display:block}
+:root{--bleu:#16264A;--or:#C9A24B;--creme:#F7F2E7;--carte:#1E3157}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bleu);color:var(--creme);font-family:system-ui,Roboto,sans-serif;line-height:1.55}
+main{max-width:520px;margin:0 auto;padding:40px 24px 60px}
+h1{font-family:Georgia,serif;font-size:38px;margin:0;text-align:center}
+.dev{color:var(--or);font-family:Georgia,serif;font-style:italic;font-size:18px;margin:12px 0 26px;line-height:1.4;text-align:center}
+.intro{text-align:center;font-size:17px}
+a.btn{display:block;background:var(--or);color:var(--bleu);text-decoration:none;text-align:center;font-weight:700;font-size:18px;padding:16px;border-radius:30px;margin:28px 0 10px}
+.sous{text-align:center;font-size:13px;opacity:.8;margin:0 0 36px}
+h2{font-family:Georgia,serif;font-size:22px;color:var(--or);border-top:1px solid rgba(255,255,255,.15);padding-top:28px;margin-top:36px}
+.pas{display:flex;gap:14px;margin:18px 0}
+.pas b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--or);color:var(--bleu);text-align:center;line-height:30px;font-size:15px;font-weight:700}
+.pas div{flex:1}
+.pas .t{font-weight:600}
+.pas .d{opacity:.85;font-size:15px;margin-top:3px}
+.note{background:var(--carte);border-radius:14px;padding:14px 16px;font-size:14px;margin-top:10px}
+.note b{color:var(--or)}
+footer{text-align:center;font-size:13px;opacity:.7;margin-top:40px;line-height:1.5}
 </style>
 </head>
 <body>
 <main>
 <h1>Premier servi</h1>
 <div class="dev">« Messire Dieu premier servi. »<br>Sainte Jeanne d’Arc</div>
-<p>Chaque jour, vos applications les plus distrayantes restent fermées tant que vous n’avez pas pris un temps de lecture : la Bible, ou un texte d’un saint.</p>
+<p class="intro">Chaque jour, vos applications les plus distrayantes restent fermées tant que vous n’avez pas pris un temps de lecture : la Bible, ou un texte d’un saint.</p>
+
 <a class="btn" href="Premier-servi.apk" download>Télécharger pour Android</a>
-<small>Après le téléchargement, ouvrez le fichier et acceptez l’installation. L’application se met ensuite à jour d’elle-même. Paroisse personnelle La Croix glorieuse, Strasbourg.</small>
+<p class="sous">Gratuit · sans publicité · rien ne quitte votre téléphone</p>
+
+<h2>Installation, étape par étape</h2>
+<p style="opacity:.85;font-size:15px">Premier servi ne passe pas par le Play Store : Android pose donc quelques questions de sécurité. C’est normal. Voici comment répondre.</p>
+
+<div class="pas"><b>1</b><div><div class="t">Téléchargez puis ouvrez le fichier</div><div class="d">Touchez le bouton ci-dessus, puis ouvrez le fichier <i>Premier-servi.apk</i> une fois téléchargé.</div></div></div>
+
+<div class="pas"><b>2</b><div><div class="t">Autorisez cette installation</div><div class="d">Android demande d’autoriser l’installation depuis votre navigateur ou votre gestionnaire de fichiers. Acceptez.</div></div></div>
+
+<div class="pas"><b>3</b><div><div class="t">Si « Play Protect » propose une analyse</div><div class="d">Laissez analyser, puis installez. L’application est sans danger : elle ne lit rien et n’envoie rien.</div></div></div>
+
+<div class="pas"><b>4</b><div><div class="t">Ouvrez l’application et suivez les trois écrans</div><div class="d">Durée de lecture, applications à bloquer, puis activation du blocage.</div></div></div>
+
+<div class="pas"><b>5</b><div><div class="t">Accordez les deux autorisations</div><div class="d">« Accès aux données d’utilisation » et « Affichage par-dessus les autres applications ». L’application vous mène à chacune.</div></div></div>
+
+<div class="note"><b>Si Android affiche « L’accès a été refusé à cette appli » (paramètre restreint) :</b> c’est une sécurité normale pour les applications installées par fichier. Dans Premier servi, touchez <b>« Ouvrir la fiche de l’application »</b>, puis les <b>trois points</b> en haut à droite, puis <b>« Autoriser les paramètres restreints »</b>. Revenez ensuite accorder l’autorisation : elle s’activera.</div>
+
+<div class="note"><b>Sur Xiaomi, Redmi ou Poco :</b> pour que le blocage tienne dans le temps, ouvrez les réglages du téléphone, cherchez Premier servi, et autorisez son <b>« démarrage automatique »</b>.</div>
+
+<h2>Ensuite</h2>
+<p style="opacity:.9;font-size:15px">L’application se met à jour d’elle-même : vous n’aurez plus rien à télécharger. Les mises à jour arrivent toutes seules sur tous les téléphones où elle est installée.</p>
+
+<footer>Paroisse personnelle La Croix glorieuse — Strasbourg<br>Bible dans la traduction du chanoine Crampon · écrits des saints du domaine public</footer>
 </main>
 </body>
 </html>
